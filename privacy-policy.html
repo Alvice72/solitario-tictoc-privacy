@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Solitario TicToc</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --green:  #1a472a;
+      --gold:   #c9a84c;
+      --cream:  #f5f0e8;
+      --dark:   #111;
+      --muted:  #5a5a5a;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--green);
+      background-image:
+        repeating-linear-gradient(45deg, rgba(255,255,255,.015) 0px, rgba(255,255,255,.015) 1px, transparent 1px, transparent 50%),
+        repeating-linear-gradient(-45deg, rgba(255,255,255,.015) 0px, rgba(255,255,255,.015) 1px, transparent 1px, transparent 50%);
+      background-size: 20px 20px;
+      min-height: 100vh;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 48px 16px;
+      font-family: 'Lora', Georgia, serif;
+      color: var(--dark);
+    }
+
+    .card {
+      background: var(--cream);
+      max-width: 720px;
+      width: 100%;
+      border-radius: 4px;
+      box-shadow: 0 8px 48px rgba(0,0,0,.45);
+      overflow: hidden;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--green);
+      padding: 40px 48px 36px;
+      text-align: center;
+      position: relative;
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .suit-row {
+      font-size: 2rem;
+      letter-spacing: .4em;
+      color: var(--gold);
+      margin-bottom: 16px;
+      opacity: .85;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', 'Times New Roman', serif;
+      font-size: clamp(1.8rem, 5vw, 2.8rem);
+      color: var(--cream);
+      letter-spacing: .05em;
+      line-height: 1.15;
+    }
+
+    header p.subtitle {
+      color: var(--gold);
+      font-size: .9rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      margin-top: 8px;
+    }
+
+    /* ── Body ── */
+    .body {
+      padding: 44px 48px 56px;
+    }
+
+    .effective {
+      font-size: .82rem;
+      color: var(--muted);
+      font-style: italic;
+      margin-bottom: 36px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(0,0,0,.1);
+    }
+
+    section { margin-bottom: 36px; }
+
+    section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      color: var(--green);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    section h2::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(to right, var(--gold), transparent);
+    }
+
+    section p, section li {
+      font-size: .95rem;
+      line-height: 1.8;
+      color: #333;
+    }
+
+    section ul {
+      padding-left: 1.4em;
+      margin-top: 8px;
+    }
+
+    section ul li { margin-bottom: 4px; }
+
+    .highlight-box {
+      background: rgba(26,71,42,.07);
+      border-left: 4px solid var(--gold);
+      padding: 16px 20px;
+      border-radius: 0 4px 4px 0;
+      margin-top: 12px;
+      font-size: .92rem;
+      line-height: 1.7;
+      color: #333;
+    }
+
+    /* ── Footer ── */
+    footer {
+      background: var(--green);
+      border-top: 3px solid var(--gold);
+      padding: 24px 48px;
+      text-align: center;
+      color: rgba(245,240,232,.65);
+      font-size: .78rem;
+      letter-spacing: .06em;
+    }
+
+    footer strong { color: var(--gold); font-weight: 600; }
+
+    @media (max-width: 560px) {
+      header, .body, footer { padding-left: 24px; padding-right: 24px; }
+    }
+  </style>
+</head>
+<body>
+<div class="card">
+
+  <header>
+    <div class="suit-row">♠ ♥ ♦ ♣</div>
+    <h1>Solitario TicToc</h1>
+    <p class="subtitle">Privacy Policy</p>
+  </header>
+
+  <div class="body">
+
+    <p class="effective">Data di entrata in vigore: 21 aprile 2025 &nbsp;·&nbsp; Ultimo aggiornamento: 21 aprile 2025</p>
+
+    <section>
+      <h2>1. Introduzione</h2>
+      <p>
+        Benvenuto in <strong>Solitario TicToc</strong>. La tua privacy è importante per noi.
+        Questa Privacy Policy spiega in modo chiaro come la nostra applicazione gestisce
+        (o meglio, <em>non gestisce</em>) le informazioni degli utenti.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Raccolta dei dati</h2>
+      <div class="highlight-box">
+        🃏 <strong>Solitario TicToc non raccoglie, archivia né trasmette alcun dato personale.</strong><br />
+        L'app non richiede registrazione, account o accesso a informazioni del dispositivo
+        che possano identificarti.
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Dati di utilizzo e Analytics</h2>
+      <p>
+        L'applicazione <strong>non utilizza</strong> alcun servizio di analytics o tracciamento,
+        inclusi ma non limitati a:
+      </p>
+      <ul>
+        <li>Firebase Analytics</li>
+        <li>Apple GameCenter</li>
+        <li>Qualsiasi SDK di terze parti per la raccolta dati</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Pubblicità</h2>
+      <p>
+        Solitario TicToc è un gioco <strong>completamente privo di pubblicità</strong>.
+        Non vengono mostrati annunci pubblicitari di alcun tipo e nessuna rete pubblicitaria
+        (come AdMob o simili) è integrata nell'applicazione.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Acquisti in-app</h2>
+      <p>
+        L'applicazione non include acquisti in-app, abbonamenti o contenuti a pagamento.
+        Solitario TicToc è gratuita e completa nella sua interezza.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Idoneità per i minori</h2>
+      <p>
+        Solitario TicToc è un classico gioco di carte privo di qualsiasi contenuto
+        inappropriato. Non contiene:
+      </p>
+      <ul>
+        <li>Violenza o contenuti cruenti</li>
+        <li>Contenuti sessuali o linguaggio esplicito</li>
+        <li>Riferimenti ad alcol, tabacco o sostanze stupefacenti</li>
+        <li>Pubblicità o link a siti esterni</li>
+      </ul>
+      <p style="margin-top:10px;">
+        L'app è pertanto adatta a tutti i gruppi di età, inclusi i minori,
+        ed è classificata <strong>4+</strong> su App Store.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Servizi di terze parti</h2>
+      <p>
+        Solitario TicToc non integra librerie, SDK o servizi di terze parti
+        che raccolgano dati sull'utente.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Modifiche a questa Privacy Policy</h2>
+      <p>
+        Qualora in futuro dovessimo apportare modifiche a questa policy, pubblicheremo
+        la versione aggiornata su questa stessa pagina con la nuova data di entrata in vigore.
+        Ti invitiamo a consultarla periodicamente.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Contatti</h2>
+      <p>
+        Per qualsiasi domanda relativa a questa Privacy Policy puoi contattarci
+        all'indirizzo e-mail indicato nella scheda dell'app su App Store.
+      </p>
+    </section>
+
+  </div><!-- /.body -->
+
+  <footer>
+    <strong>Solitario TicToc</strong> &nbsp;·&nbsp; Tutti i diritti riservati &nbsp;·&nbsp;
+    ♠ ♥ ♦ ♣
+  </footer>
+
+</div>
+</body>
+</html>
